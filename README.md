@@ -7,6 +7,12 @@
   <a href="https://traceit-protect-your-content-create-and-test.vercel.app/">
     <img src="https://img.shields.io/badge/Live%20Demo-Explore%20TraceIt-2ea44f?style=for-the-badge" alt="Live Demo"/>
   </a>
+  <a href="https://traceit-backend.onrender.com">
+    <img src="https://img.shields.io/badge/Backend%20API-Render-46a2f1?style=for-the-badge" alt="Backend API"/>
+  </a>
+  <a href="https://traceit-backend.onrender.com/docs">
+    <img src="https://img.shields.io/badge/API%20Docs-Swagger-85a34a?style=for-the-badge" alt="API Docs"/>
+  </a>
 </p>
 
 <p align="center">
